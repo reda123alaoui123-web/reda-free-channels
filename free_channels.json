@@ -517,6 +517,12 @@
  },
  {
   "group": "أفلام",
+  "id": "film-mbc-masr",
+  "name": "MBC مصر",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
+ },
+ {
+  "group": "أفلام",
   "id": "film-jordan-drama",
   "name": "الأردن دراما",
   "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8"
