@@ -1,0 +1,734 @@
+[
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-radio-kuwait",
+  "name": "إذاعة القرآن الكريم",
+  "url": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-saad-alghamdi",
+  "name": "سعد الغامدي",
+  "url": "https://serverkw.quran-uni.com:8026/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulbasit",
+  "name": "عبد الباسط عبد الصمد",
+  "url": "https://serverkw.quran-uni.com:8004/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-minshawi",
+  "name": "محمد صديق المنشاوي",
+  "url": "https://serverkw.quran-uni.com:8074/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-minshawi-mujawwad",
+  "name": "المنشاوي - المصحف المجود",
+  "url": "https://serverkw.quran-uni.com:8230/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-minshawi-muallim",
+  "name": "المنشاوي - المصحف المعلم",
+  "url": "https://serverkw.quran-uni.com:8242/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-husary",
+  "name": "محمود خليل الحصري",
+  "url": "https://serverkw.quran-uni.com:8018/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-mishary-alafasy",
+  "name": "مشاري العفاسي",
+  "url": "https://serverkw.quran-uni.com:8002/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-maher-almuaiqly",
+  "name": "ماهر المعيقلي",
+  "url": "https://serverkw.quran-uni.com:8014/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-sudais",
+  "name": "عبد الرحمن السديس",
+  "url": "https://serverkw.quran-uni.com:8196/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-shuraim",
+  "name": "سعود الشريم",
+  "url": "https://serverkw.quran-uni.com:8194/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-yasser-aldosari",
+  "name": "ياسر الدوسري",
+  "url": "https://serverkw.quran-uni.com:8168/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-ajmi",
+  "name": "أحمد العجمي",
+  "url": "https://serverkw.quran-uni.com:8184/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-fares-abbad",
+  "name": "فارس عباد",
+  "url": "https://serverkw.quran-uni.com:8068/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-nasser-alqatami",
+  "name": "ناصر القطامي",
+  "url": "https://serverkw.quran-uni.com:8166/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-khalid-aljaleel",
+  "name": "خالد الجليل",
+  "url": "https://serverkw.quran-uni.com:8062/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-khalid-alqahtani",
+  "name": "خالد القحطاني",
+  "url": "https://serverkw.quran-uni.com:8070/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abu-bakr-alshatri",
+  "name": "أبو بكر الشاطري",
+  "url": "https://serverkw.quran-uni.com:8162/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-hani-alrifai",
+  "name": "هاني الرفاعي",
+  "url": "https://serverkw.quran-uni.com:8154/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-ali-alhuthaifi",
+  "name": "علي الحذيفي",
+  "url": "https://serverkw.quran-uni.com:8186/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-mohamed-ayoub",
+  "name": "محمد أيوب",
+  "url": "https://serverkw.quran-uni.com:8158/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-mohamed-jibreel",
+  "name": "محمد جبريل",
+  "url": "https://serverkw.quran-uni.com:8160/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-mustafa-ismail",
+  "name": "مصطفى إسماعيل",
+  "url": "https://serverkw.quran-uni.com:8224/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-mahmoud-albanna",
+  "name": "محمود علي البنا",
+  "url": "https://serverkw.quran-uni.com:8024/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-tablawi",
+  "name": "محمد الطبلاوي",
+  "url": "https://serverkw.quran-uni.com:8078/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-idris-abkar",
+  "name": "إدريس أبكر",
+  "url": "https://serverkw.quran-uni.com:8236/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-fahd-alkandari",
+  "name": "فهد الكندري",
+  "url": "https://serverkw.quran-uni.com:8240/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdullah-aljuhani",
+  "name": "عبد الله عواد الجهني",
+  "url": "https://serverkw.quran-uni.com:8066/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdullah-basfar",
+  "name": "عبد الله بصفر",
+  "url": "https://serverkw.quran-uni.com:8182/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdullah-khayyat",
+  "name": "عبد الله خياط",
+  "url": "https://serverkw.quran-uni.com:8152/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-ali-jaber",
+  "name": "عبد الله علي جابر",
+  "url": "https://serverkw.quran-uni.com:8150/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulbari-althubaiti",
+  "name": "عبد الباري الثبيتي",
+  "url": "https://serverkw.quran-uni.com:8222/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulrahman-alausi",
+  "name": "عبد الرحمن العوسي",
+  "url": "https://serverkw.quran-uni.com:8076/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulaziz-alahmad",
+  "name": "عبد العزيز الأحمد",
+  "url": "https://serverkw.quran-uni.com:8142/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulaziz-alzahrani",
+  "name": "عبد العزيز الزهراني",
+  "url": "https://serverkw.quran-uni.com:8234/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulmohsen-alqasim",
+  "name": "عبد المحسن القاسم",
+  "url": "https://serverkw.quran-uni.com:8188/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulwali-alarkani",
+  "name": "عبد الولي الأركاني",
+  "url": "https://serverkw.quran-uni.com:8238/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-ibrahim-alakhdar",
+  "name": "إبراهيم الأخضر",
+  "url": "https://serverkw.quran-uni.com:8192/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-tawfiq-alsaigh",
+  "name": "توفيق الصايغ",
+  "url": "https://serverkw.quran-uni.com:8220/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-jazaa-alsuwailih",
+  "name": "جزاع الصويلح",
+  "url": "https://serverkw.quran-uni.com:8228/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-khalifa-altunaiji",
+  "name": "خليفة الطنيجي",
+  "url": "https://serverkw.quran-uni.com:8190/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-zaki-daghistani",
+  "name": "زكي داغستاني",
+  "url": "https://serverkw.quran-uni.com:8072/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-shayaa-altamimi",
+  "name": "شايع التميمي",
+  "url": "https://serverkw.quran-uni.com:8264/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-emad-zuhair",
+  "name": "عماد زهير حافظ",
+  "url": "https://serverkw.quran-uni.com:8082/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-mohamed-alluhaidan",
+  "name": "محمد اللحيدان",
+  "url": "https://serverkw.quran-uni.com:8156/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-wadih-alyamani",
+  "name": "وديع اليمني",
+  "url": "https://serverkw.quran-uni.com:8226/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-osama-abuzayd",
+  "name": "أسامة بن محمد أبو زيد",
+  "url": "https://serverkw.quran-uni.com:8080/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-abdulbasit-warsh",
+  "name": "عبد الباسط عبد الصمد - ورش",
+  "url": "https://serverkw.quran-uni.com:8210/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-omar-alqazabri-warsh",
+  "name": "عمر القزابري - ورش",
+  "url": "https://serverkw.quran-uni.com:8212/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-aloyoun-alkoshi-warsh",
+  "name": "العيون الكوشي - ورش",
+  "url": "https://serverkw.quran-uni.com:8164/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-ibrahim-aldosari-warsh",
+  "name": "إبراهيم الدوسري - ورش",
+  "url": "https://serverkw.quran-uni.com:8208/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-yassin-aljazairi-warsh",
+  "name": "ياسين الجزائري - ورش",
+  "url": "https://serverkw.quran-uni.com:8218/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-husary-qalun",
+  "name": "الحصري - قالون",
+  "url": "https://serverkw.quran-uni.com:8206/stream.mp3"
+ },
+ {
+  "group": "القرآن الكريم",
+  "id": "quran-husary-duri",
+  "name": "الحصري - الدوري",
+  "url": "https://serverkw.quran-uni.com:8050/stream.mp3"
+ },
+ {
+  "group": "مغربية",
+  "id": "ma-medi1-maghreb",
+  "name": "Medi1 TV المغرب",
+  "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8"
+ },
+ {
+  "group": "مغربية",
+  "id": "ma-medi1-arabic",
+  "name": "Medi1 TV عربي",
+  "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8"
+ },
+ {
+  "group": "مغربية",
+  "id": "ma-medi1-afrique",
+  "name": "Medi1 TV Afrique",
+  "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8"
+ },
+ {
+  "group": "مغربية",
+  "id": "ma-chada",
+  "name": "Chada TV شدى",
+  "url": "https://chadatv.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8"
+ },
+ {
+  "group": "مغربية",
+  "id": "ma-mbc5",
+  "name": "MBC 5",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "bein-xtra",
+  "name": "beIN SPORTS XTRA",
+  "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "red-bull-tv",
+  "name": "Red Bull TV",
+  "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-ktv-plus",
+  "name": "الكويت سبورت بلس",
+  "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-oman",
+  "name": "عُمان الرياضية",
+  "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-bahrain1",
+  "name": "البحرين الرياضية 1",
+  "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-bahrain2",
+  "name": "البحرين الرياضية 2",
+  "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-jordan",
+  "name": "الأردن الرياضية",
+  "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-fifa-en",
+  "name": "FIFA+ English",
+  "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-fifa-fr",
+  "name": "FIFA+ Français",
+  "url": "https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-rmtv",
+  "name": "Real Madrid TV",
+  "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-eurovision",
+  "name": "Eurovision Sport",
+  "url": "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-rally",
+  "name": "Rally TV",
+  "url": "https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-fuel",
+  "name": "FUEL TV",
+  "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-trace",
+  "name": "Trace Sport Stars",
+  "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+ },
+ {
+  "group": "رياضة",
+  "id": "sport-tennis",
+  "name": "Tennis Channel",
+  "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-aflam",
+  "name": "أفلام",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-action",
+  "name": "Movies Action",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-thriller",
+  "name": "Movies Thriller",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-babalhara",
+  "name": "باب الحارة",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-maraya",
+  "name": "مرايا",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-mbc-drama",
+  "name": "MBC Drama",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-mbc-plus-drama",
+  "name": "MBC+ Drama",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-mbc-masr-drama",
+  "name": "MBC Masr Drama",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-mbc1",
+  "name": "MBC 1",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-mbc4",
+  "name": "MBC 4",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-mbc-bollywood",
+  "name": "MBC Bollywood",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-jordan-drama",
+  "name": "الأردن دراما",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-jordan-comedy",
+  "name": "الأردن كوميديا",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-moviesphere-uk",
+  "name": "MovieSphere UK",
+  "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
+ },
+ {
+  "group": "أفلام",
+  "id": "film-great-movies",
+  "name": "GREAT! Movies",
+  "url": "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-asharq-discovery",
+  "name": "الشرق ديسكفري",
+  "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-asharq-doc",
+  "name": "الشرق الوثائقية",
+  "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-sharjah",
+  "name": "تلفزيون الشارقة",
+  "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-sharjah2",
+  "name": "الشارقة 2",
+  "url": "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-kalba",
+  "name": "الشرقية من كلباء",
+  "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-wousta",
+  "name": "الوسطى",
+  "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-thaqafiya",
+  "name": "الثقافية السعودية",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-alarabiya-programs",
+  "name": "العربية برامج",
+  "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-oman-cultural",
+  "name": "عُمان الثقافية",
+  "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-ktv-ethraa",
+  "name": "الكويت إثراء",
+  "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-qatar1",
+  "name": "قطر 1",
+  "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-qatar2",
+  "name": "قطر 2",
+  "url": "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-alrayyan",
+  "name": "الريان",
+  "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-jordan-tourism",
+  "name": "الأردن سياحة",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-jordan-archive",
+  "name": "الأردن أرشيف",
+  "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-cgtn-doc",
+  "name": "CGTN Documentary",
+  "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-rt-doc",
+  "name": "RT Documentary",
+  "url": "https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-wildearth",
+  "name": "WildEarth سفاري",
+  "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-inwild",
+  "name": "INWILD",
+  "url": "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-naturetime",
+  "name": "NatureTime",
+  "url": "https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-history-hit",
+  "name": "History Hit",
+  "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-waterbear",
+  "name": "WaterBear",
+  "url": "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "doc-magellan",
+  "name": "MagellanTV Now",
+  "url": "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8"
+ },
+ {
+  "group": "وثائقي",
+  "id": "dw-arabic",
+  "name": "DW عربية",
+  "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "al-jazeera",
+  "name": "الجزيرة",
+  "url": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "al-jazeera-mubasher",
+  "name": "الجزيرة مباشر",
+  "url": "https://live-hls-web-ajm-ll-bp.thehlive.com/AJM/index.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "al-arabiya",
+  "name": "العربية",
+  "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "al-hadath",
+  "name": "الحدث",
+  "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "sky-news-arabia",
+  "name": "سكاي نيوز عربية",
+  "url": "https://stream.skynewsarabia.com/hls/sna.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "asharq-news",
+  "name": "الشرق للأخبار",
+  "url": "https://live-news-v2.asharq.com/asharq.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "trt-arabi",
+  "name": "TRT عربي",
+  "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "rt-arabic",
+  "name": "RT عربي",
+  "url": "https://rt-arb.rttv.com/live/rtarab/playlist.m3u8"
+ },
+ {
+  "group": "أخبار",
+  "id": "cgtn-arabic",
+  "name": "CGTN العربية",
+  "url": "https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8"
+ }
+]
