@@ -511,6 +511,12 @@
  },
  {
   "group": "أفلام",
+  "id": "film-mbc-iraq",
+  "name": "MBC العراق",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8"
+ },
+ {
+  "group": "أفلام",
   "id": "film-jordan-drama",
   "name": "الأردن دراما",
   "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8"
